@@ -1,0 +1,9 @@
+CAMPUS PUZZLE SCHEDULING REPORT
+
+Scheduled Classes: 5
+Unscheduled Classes: 0
+Total Wasted Seats: 90
+
+UNSCHEDULED CLASSES
+-------------------
+None

@@ -1,0 +1,73 @@
+{
+  "classes": [
+    {
+      "id": "CS101",
+      "students": 120,
+      "professor": "P1"
+    },
+    {
+      "id": "MATH101",
+      "students": 80,
+      "professor": "P2"
+    },
+    {
+      "id": "AI101",
+      "students": 60,
+      "professor": "P1"
+    },
+    {
+      "id": "DB101",
+      "students": 50,
+      "professor": "P3"
+    },
+    {
+      "id": "NET101",
+      "students": 40,
+      "professor": "P4"
+    }
+  ],
+
+  "rooms": [
+    {
+      "id": "R101",
+      "capacity": 150
+    },
+    {
+      "id": "R102",
+      "capacity": 100
+    },
+    {
+      "id": "R103",
+      "capacity": 70
+    },
+    {
+      "id": "R104",
+      "capacity": 60
+    }
+  ],
+
+  "student_groups": {
+    "Year1CS": [
+      "CS101",
+      "MATH101",
+      "DB101"
+    ],
+
+    "Year1AI": [
+      "AI101",
+      "CS101"
+    ],
+
+    "Year1NET": [
+      "NET101",
+      "DB101"
+    ]
+  },
+
+  "timeslots": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00"
+  ]
+}
